@@ -11,7 +11,7 @@ Sağ üstteki yeşil **"Code"** butonuna tıkla → **"Download ZIP"** seç → 
 1. Chrome'da adres çubuğuna **`chrome://extensions`** yaz ve Enter'a bas
 2. Sağ üstten **"Geliştirici modu"** (Developer mode) anahtarını aç
 3. **"Paketlenmemiş öğe yükle"** (Load unpacked) butonuna tıkla
-4. Az önce çıkarttığın **`sahibinden-ai`** klasörünü seç
+4. Az önce çıkarttığın klasörünü seç
 5. Eklenti yüklendi! 
 
 3. API Key Al

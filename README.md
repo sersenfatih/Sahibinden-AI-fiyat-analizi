@@ -8,7 +8,6 @@ Kurulum
 1. Dosyaları İndir
 Sağ üstteki yeşil **"Code"** butonuna tıkla → **"Download ZIP"** seç → ZIP'i bilgisayarına çıkart.
 
-2. Chrome'a Yükle
 1. Chrome'da adres çubuğuna **`chrome://extensions`** yaz ve Enter'a bas
 2. Sağ üstten **"Geliştirici modu"** (Developer mode) anahtarını aç
 3. **"Paketlenmemiş öğe yükle"** (Load unpacked) butonuna tıkla

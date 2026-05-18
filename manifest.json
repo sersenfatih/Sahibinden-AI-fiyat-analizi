@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Sahibinden AI Fiyat Analizi",
+  "version": "3.0.0",
+  "description": "Sahibinden.com ilanlarını yapay zeka ile analiz eder ve fiyatı değerlendirir.",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel"],
+  "host_permissions": [
+    "https://www.sahibinden.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "action": {
+    "default_title": "Sahibinden AI Analiz"
+  },
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.sahibinden.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
